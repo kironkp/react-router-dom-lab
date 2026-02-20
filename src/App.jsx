@@ -17,7 +17,8 @@ const App = () => {
   const [mailboxes, setMailbox] = useState(initialState)
 
   const addMailbox = (newMailboxData) => {
-    newMailboxData._id = mailboxes.length + 1;
+    const maxId = mailboxes.reduce((max, m) => Math.max(max, m._id), 0);
+    newMailboxData._id = maxId + 1;
     setMailbox([...mailboxes, newMailboxData]);
   }
 

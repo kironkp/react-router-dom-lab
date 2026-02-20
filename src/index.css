@@ -98,6 +98,7 @@ li {
 form {
   display: flex;
   flex-direction: column;
+  max-width: 600px;
 }
 
 label,
@@ -110,8 +111,34 @@ input,
 select,
 textarea {
   padding: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  max-width: 200px;
 }
 
 button {
   background-color: #535bf2;
+}
+
+h1 {
+  text-align: left;
+}
+
+h2 {
+  text-align: left;
+}
+
+dt {
+  text-align: left;
+}
+
+label {
+  text-align: left;
+}
+
+input {
+  text-align: left;
 }

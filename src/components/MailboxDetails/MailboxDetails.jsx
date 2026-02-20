@@ -3,7 +3,7 @@ import { useParams } from 'react-router'
 
 const MailboxDetails = (props) => {
     const { mailboxId } = useParams()
-    // console.log('mailbox id ', mailboxId)
+    console.log('mailbox id ', mailboxId)
     
     console.log(props.mailboxes)
     const singleMailbox = props.mailboxes.find((mail) => (
@@ -13,14 +13,11 @@ const MailboxDetails = (props) => {
 
     return (
         <>
-            <dt>Mailbox:</dt>
-            {/* <dd>{singleMailbox._id}</dd> */}
+            <h1>Mailbox {singleMailbox._id}</h1>
             <dl>
-                <dt>Details:</dt>
-                <dt>Boxholder:</dt>
-                <dd>{singleMailbox.boxOwner}</dd>
-                <dt>Weight</dt>
-                <dd>{singleMailbox.boxSize}</dd>
+                <h2>Details:</h2>
+                <dt>Boxholder: {singleMailbox.boxOwner}</dt>
+                <dt>Box Size: {singleMailbox.boxSize}</dt>
             </dl>
         </>
     )

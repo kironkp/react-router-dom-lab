@@ -2,9 +2,8 @@ import { useState } from 'react'
 import { useNavigate } from 'react-router'
 
 const initialState = {
-  id: 0,
   boxOwner: '',
-  boxSize: '',
+  boxSize: 'Small',
 };
 
 const MailboxForm = (props) => {
@@ -26,30 +25,25 @@ const MailboxForm = (props) => {
         <main>
             <h2>New Mailbox</h2>
             <form onSubmit={handleSubmit}>
-                <label htmlFor='id'>id#</label>
-                <input
-                    type="number"
-                    id="id"
-                    name="id"
-                    value={formData._id}
-                    onChange={handleChange}
-                />
-                <label htmlFor="boxOwner">Boxholder:</label>
+                <label htmlFor="boxOwner">Boxholder Name:</label>
                 <input 
-                    type='boxOwner' 
+                    type='text' 
                     id='boxOwner' 
                     name='boxOwner'
                     value={formData.boxOwner} 
                     onChange={handleChange} 
                 />
                 <label htmlFor="boxSize">Box Size:</label>
-                <input 
-                    type='boxSize' 
-                    id='boxSize' 
+                <select
+                    id='boxSize'
                     name='boxSize'
-                    value={formData.boxSize} 
-                    onChange={handleChange} 
-                />
+                    value={formData.boxSize}
+                    onChange={handleChange}
+                >
+                    <option value="Small">Small</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Large">Large</option>
+                </select>
                 <button type="submit">Submit</button>
             </form>
         </main>
