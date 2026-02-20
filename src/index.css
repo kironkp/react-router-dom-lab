@@ -66,3 +66,79 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+
+/* new */
+
+body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+ul {
+  padding: 0;
+  display: flex;
+  list-style: none;
+}
+
+li {
+  margin-right: 16px;
+}
+
+.mail-box {
+  border: 2px solid white;
+  padding: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+}
+
+label,
+button {
+  margin: 16px 0px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  padding: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  max-width: 200px;
+}
+
+button {
+  background-color: #535bf2;
+}
+
+h1 {
+  text-align: left;
+}
+
+h2 {
+  text-align: left;
+}
+
+dt {
+  text-align: left;
+}
+
+label {
+  text-align: left;
+}
+
+input {
+  text-align: left;
+}
